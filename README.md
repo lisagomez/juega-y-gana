@@ -1,5 +1,7 @@
 # 🐦 Juega y Gana
 
+[![CI](https://github.com/lisagomez/juega-y-gana/actions/workflows/ci.yml/badge.svg)](https://github.com/lisagomez/juega-y-gana/actions/workflows/ci.yml)
+
 Plataforma de torneos de **Flappy Bird** con premios en dinero.
 Los usuarios compran boletos; cada boleto es un par **usuario + contraseña únicos**.
 Cuando un torneo se llena, inicia 48 hrs después y hay 48 hrs para jugar — **una sola
